@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CouchbaseLiteSwift",
-            url: "https://packages.couchbase.com/releases/couchbase-lite-ios/3.3.3/couchbase-lite-swift_xc_community_3.3.3.zip",
-            checksum: "1aade734b94af0b8bec0822e0ba1d3a5f985df29cbd4472d19fe8cdc6e060364"
+            url: "https://packages.couchbase.com/releases/couchbase-lite-ios/3.3.5/couchbase-lite-swift_xc_community_3.3.5.zip",
+            checksum: "9f1bd53d0aaa851db8e51c07aecac65aced6d0b18dd9cc45c76d517e03a4267a"
         )
     ]
 )
